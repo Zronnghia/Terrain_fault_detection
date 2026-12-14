@@ -1,0 +1,6 @@
+{
+  "name": "trn_engine",
+  "version": "1.0.0",
+  "description": "Suy luận nhận dạng địa hình và phát hiện bất thường trên ESP32-S3 Cần model_data.h do tools/export_model.py sinh ra.",
+  "build": { "flags": ["-O2"] }
+}

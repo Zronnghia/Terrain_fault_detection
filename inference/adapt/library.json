@@ -1,0 +1,6 @@
+{
+  "name": "trn_adapt",
+  "version": "1.0.0",
+  "description": "Lop thich nghi: bo dieu khien toc do banh + uoc luong + giam sat su co/dia hinh. C++ thuan, khong cap phat dong.",
+  "build": { "flags": ["-O2"] }
+}

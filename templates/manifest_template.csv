@@ -1,0 +1,7 @@
+file,session_id,terrain,fault,role,battery_v_start,date,notes
+run_0001.bin,C01,air,none,calib,12.5,2026-12-12,"hiệu chuẩn lần 1, bánh nhấc khỏi đất"
+run_0002.bin,C02,air,none,calib,11.6,2026-12-12,"hiệu chuẩn lần 2, pin đã xả bớt"
+run_0003.bin,S01,tile,none,train,12.4,2026-12-12,
+run_0004.bin,S02,tile,none,val,12.3,2026-12-12,
+run_0005.bin,S03,tile,none,test,11.9,2026-12-13,
+run_0006.bin,S04,tile,wheel_block,test,12.1,2026-12-13,"miếng đệm cao su ép vào vành bánh phải, mức 1"
